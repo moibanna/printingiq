@@ -1,35 +1,6 @@
 {
- "ranAt": "2026-12-10T14:29:38Z",
+ "ranAt": "2026-12-11T01:47:05Z",
  "total": 1977,
  "exchangeRate": "market rate 1685 IQD per USD (2026-12-10, https://shafaq.com/en/Economy/Dollar-holds-steady-in-Baghdad-and-Erbil)",
- "sources": [
-  {
-   "id": "printway",
-   "ok": true,
-   "products": 546,
-   "before": 544,
-   "seconds": 6
-  },
-  {
-   "id": "365promo",
-   "ok": true,
-   "products": 314,
-   "before": 306,
-   "seconds": 3
-  },
-  {
-   "id": "penna",
-   "ok": true,
-   "products": 332,
-   "before": 332,
-   "seconds": 2
-  },
-  {
-   "id": "toolmart",
-   "ok": true,
-   "products": 785,
-   "before": 785,
-   "seconds": 34
-  }
- ]
+ "sources": []
 }
