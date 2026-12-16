@@ -1,35 +1,6 @@
 {
- "ranAt": "2026-12-15T19:31:33Z",
+ "ranAt": "2026-12-16T03:50:48Z",
  "total": 1973,
  "exchangeRate": "kept previous rate 1688 (ValueError: no dollar market report found on https://shafaq.com/en/Economy)",
- "sources": [
-  {
-   "id": "printway",
-   "ok": true,
-   "products": 546,
-   "before": 546,
-   "seconds": 9
-  },
-  {
-   "id": "365promo",
-   "ok": true,
-   "products": 312,
-   "before": 313,
-   "seconds": 3
-  },
-  {
-   "id": "penna",
-   "ok": true,
-   "products": 330,
-   "before": 330,
-   "seconds": 3
-  },
-  {
-   "id": "toolmart",
-   "ok": true,
-   "products": 785,
-   "before": 785,
-   "seconds": 34
-  }
- ]
+ "sources": []
 }
