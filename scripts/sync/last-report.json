@@ -1,6 +1,35 @@
 {
- "ranAt": "2026-12-16T05:37:45Z",
- "total": 1973,
- "exchangeRate": "kept previous rate 1688 (ValueError: no dollar market report found on https://shafaq.com/en/Economy)",
- "sources": []
+ "ranAt": "2026-12-16T11:44:42Z",
+ "total": 1975,
+ "exchangeRate": "market rate 1688 IQD per USD (2026-12-16, https://shafaq.com/en/Economy/Dollar-steadies-in-Baghdad-and-Erbil)",
+ "sources": [
+  {
+   "id": "printway",
+   "ok": true,
+   "products": 549,
+   "before": 546,
+   "seconds": 6
+  },
+  {
+   "id": "365promo",
+   "ok": true,
+   "products": 311,
+   "before": 312,
+   "seconds": 5
+  },
+  {
+   "id": "penna",
+   "ok": true,
+   "products": 330,
+   "before": 330,
+   "seconds": 2
+  },
+  {
+   "id": "toolmart",
+   "ok": true,
+   "products": 785,
+   "before": 785,
+   "seconds": 34
+  }
+ ]
 }
