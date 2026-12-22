@@ -1,6 +1,35 @@
 {
- "ranAt": "2026-12-21T20:51:23Z",
- "total": 1972,
+ "ranAt": "2026-12-22T06:44:26Z",
+ "total": 1971,
  "exchangeRate": "market rate 1686 IQD per USD (2026-12-20, https://shafaq.com/en/Economy/Dollar-rises-against-Iraqi-dinar-in-Baghdad-Erbil)",
- "sources": []
+ "sources": [
+  {
+   "id": "printway",
+   "ok": true,
+   "products": 546,
+   "before": 547,
+   "seconds": 6
+  },
+  {
+   "id": "365promo",
+   "ok": true,
+   "products": 311,
+   "before": 311,
+   "seconds": 3
+  },
+  {
+   "id": "penna",
+   "ok": true,
+   "products": 329,
+   "before": 329,
+   "seconds": 2
+  },
+  {
+   "id": "toolmart",
+   "ok": true,
+   "products": 785,
+   "before": 785,
+   "seconds": 34
+  }
+ ]
 }
